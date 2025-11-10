@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(225, 248, 240);
+    padding: 30px;
+}
+button{
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: blue;
+    color: antiquewhite;
+    padding: 10px  20px;
+
+    border: none;
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online_Registration_form</title>
+    <link rel="stylesheet" href="registrationForm.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Student Registration Form</h1>
+    <hr>
+    <h3>Information required</h3>
+ <label for="fname">First Name*</label>
+    <input type="text" id="fname" name="firstname" required><br><br>
+ <label for="lname">Last Name*</label>
+    <input type="text" id="lname" name="lastname" required><br><br>
+    <!--Info-->
+    <div class="section2">
+      <div class="row1">
+        <label for="father_name">Father's Name*</label>
+        <input type="text" name="father_name" id="father_name">
+        <label for="gender">Gender</label>
+        <select name="gender" id="gender">
+          <option value="1">choose gender</option>
+          <option value="2">Female</option>
+          <option value="3">Male</option>
+        </select>
+      </div>
+      <br>
+      <div class="row2">
+         <label for="date_of_birth">Date of Birth</label>
+        <input type="date" name="date_of_birth" id="date_of_birth">
+        <label for="CNIC">CNIC/From B*</label>
+        <input type="number" name="CNIC" id="CNIC">
+        <label for="cellNumber">Cell number</label>
+        <input type="number" name="cellNumber" id="cellNumber">
+      </div>
+      <br>
+
+    <!-- Department -->
+    <div class="section1">
+      <div class="department">
+        <h3>Department</h3>
+     <label for="Department"></label>
+     <select id="Department" name="Department">
+      <option value="1">choose department</option>
+      <option value="2">Software Engineering</option>
+      <option value="3">GIS</option>
+      <option value="4">Computer Science</option>
+      <option value="5">IT</option>
+     </select>
+      </div>
+      <div class="courses">
+        <h3>courses</h3>
+        <label for="course"></label>
+        <select name="course" id="course">
+          <option value="1">choose course</option>
+          <option value="2">Database</option>
+          <option value="3">Artifical Intelligence</option>
+          <option value="4">Cyber Security</option>
+          <option value="5">Web Development</option>
+        </select>
+      </div>
+    </div>
+      </label>
+      
+      <label for=""></label>
+        <input type="email" n class="row3"><br>
+        <label for="province">Province</label>
+        <select name="province" id="province">
+          <option value="1">choose province</option>
+          <option value="2">Gilgit Baltistan</option>
+          <option value="3">KPK</option>
+          <option value="3">Sindh</option>
+          <option value="3">Balochistan</option>
+          <option value="3">Punjab</option>
+        </select>
+        <label for="email">Email*="email" id="email">
+      </div>
+      <br>
+    </div>
+
+    <!-- Upload -->
+    <div class="section3">
+      <h3>upload your image</h3>
+     <label for="profile"></label>
+      <input type="file" name="profile" id="profile">
+    </div>
+
+    <!-- Qualification -->
+    <div class="section4">
+      <h3>Qualification</h3>
+      <table border="1px">
+        <thead>
+           <tr>
+          <th>S.No</th>
+          <th>Name of college</th>
+          <th>Subject</th>
+          <th>Percentage</th>
+          <th>Grade</th>
+        </tr>
+        </thead>
+       <tbody>
+         <tr>
+          <td>1.</td>
+          <td><input type="text"></td>
+          <td><input type="text"></td>
+          <td><input type="number"></td>
+          <td><input type="text"></td>
+        </tr>
+       </tbody>
+       
+      </table>
+    </div>
+
+    <!-- Skills -->
+    <div class="section5">
+      <h3>Skills</h3>
+      <div class="skills">
+        <label><input type="checkbox">html </label> 
+        <br>
+        <label><input type="checkbox">css </label>
+        <br>
+        <label><input type="checkbox">javaScript </label>
+        <br>
+        <label><input type="checkbox">NodeJs </label>
+        <br>
+        <label><input type="checkbox">python </label>
+        <br>
+        <label><input type="checkbox">C++ </label>
+      </div>
+    </div>
+    
+      <input type="submit" class="submit">
+   
+  </div>
+
+</body>
+</html>
